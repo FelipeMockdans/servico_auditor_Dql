@@ -1,0 +1,12 @@
+{"properties": [
+  {
+    "name": "dlq.queue.name",
+    "type": "java.lang.String",
+    "description": "A description for 'dlq.queue.name'"
+  },
+  {
+    "name": "spring.cloud.aws.sqs.listener.acknowledgement-mode",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.cloud.aws.sqs.listener.acknowledgement-mode'"
+  }
+]}
